@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MARKS Prep — IIT JEE & NEET (All Features Free)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-logo">M</div>
+        <div>
+          <div class="brand-name">MARKS Prep</div>
+          <div class="brand-sub">IIT JEE & NEET • All Features Free</div>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <select id="examSwitcher" class="exam-select" aria-label="Select Exam">
+          <option value="JEE">IIT JEE (Main + Adv)</option>
+          <option value="NEET">NEET UG</option>
+        </select>
+        <button id="themeToggle" class="icon-btn" title="Toggle Dark/Light Mode" aria-label="Toggle Theme">🌙</button>
+      </div>
+    </header>
+
+    <!-- Navigation Tabs -->
+    <nav class="nav-tabs" role="tablist">
+      <button class="nav-tab active" data-view="home">🏠 Home</button>
+      <button class="nav-tab" data-view="courses">🎬 Courses</button>
+      <button class="nav-tab" data-view="books">📖 Digital Books</button>
+      <button class="nav-tab" data-view="pyq">📚 Chapterwise PYQs</button>
+      <button class="nav-tab" data-view="mock">⏱️ Tests</button>
+      <button class="nav-tab" data-view="formulas">📐 Formulas</button>
+      <button class="nav-tab" data-view="notebook">🔖 Notebooks</button>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="mainContent" class="main-content"></main>
+  </div>
+
+  <!-- Solution / Video Modal -->
+  <div id="modalOverlay" class="modal-overlay hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="modalTitle">Detailed Solution</h3>
+        <button id="modalClose" class="icon-btn">✕</button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
